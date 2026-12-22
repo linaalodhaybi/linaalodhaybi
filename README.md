@@ -4,6 +4,14 @@ Information Technology student at **King Saud University**, on the Data Science 
 
 📍 Riyadh, Saudi Arabia · 💼 [LinkedIn](https://www.linkedin.com/in/Lina-Alodhaybi)
 
+## Graduation project
+
+**[Wethaq](https://github.com/roseal3tb/wethaq)** · [Live demo](https://wethaq-mu.vercel.app)
+
+An academic prototype for spare-parts logistics, built as a team and hosted on a teammate's account. It combines demand forecasting, inventory recommendations, and shipment tracking on Hyperledger Fabric. The live demo uses synthetic data in the browser and is not connected to a blockchain network.
+
+**Stack:** React, TypeScript, Express, PostgreSQL, Hyperledger Fabric, Python (scikit-learn)
+
 ## Projects
 
 University team projects.
