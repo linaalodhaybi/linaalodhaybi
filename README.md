@@ -18,6 +18,7 @@ University team projects.
 
 | Project | Type | What it does |
 |---|---|---|
+| **[Perfume Reviews Sentiment](https://github.com/linaalodhaybi/perfume-reviews-sentiment)** | Data science and NLP | Classifies 2,642 Arabic app reviews by sentiment; the best model (Linear SVM) reached 91.7% accuracy and 0.658 macro F1 |
 | **[Heart Failure Prediction](https://github.com/linaalodhaybi/heart-failure-prediction)** | Data mining and ML | Preprocesses a healthcare dataset and applies Decision Tree and K-Means models |
 | **[Murabaa](https://github.com/linaalodhaybi/murabaa)** | Web engineering | A platform where students build skills and collaborate on projects in writing, tech, entrepreneurship, and design |
 | **[Glam & Ping](https://github.com/linaalodhaybi/glam-and-ping)** | Network programming | A game for 2 to 4 players: identify the blurred cosmetic brand first to score |
