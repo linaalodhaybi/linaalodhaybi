@@ -6,9 +6,9 @@ Information Technology student at **King Saud University**, on the Data Science 
 
 ## Graduation project
 
-**[Wethaq](https://github.com/roseal3tb/wethaq)**
+**[Wethaq](https://github.com/linaalodhaybi/wethaq)**
 
-An academic prototype for spare-parts logistics, built as a team and hosted on a teammate's account. It combines demand forecasting, inventory recommendations, and shipment tracking on a Hyperledger Fabric test network.
+A team-built academic prototype for spare-parts logistics. It combines demand forecasting, inventory recommendations, and shipment tracking on a Hyperledger Fabric test network.
 
 **Stack:** React, TypeScript, Express, PostgreSQL, Hyperledger Fabric, Python (scikit-learn)
 
@@ -23,7 +23,7 @@ University team projects.
 | **[Glam & Ping](https://github.com/linaalodhaybi/glam-and-ping)** | Network programming | A game for 2 to 4 players: identify the blurred cosmetic brand first to score |
 | **[Tuwaiq Academy Database](https://github.com/linaalodhaybi/tuwaiq-academy-database)** | Database | Manages student info, courses, grades, attendance, and schedules |
 | **[Yusur](https://github.com/linaalodhaybi/yusur-ux-design)** | UX/UI design | A Hajj and Umrah services concept with crowd mapping, a Tawaf tracker, and a service locator |
-| **[AlFaw](https://github.com/rmbh123/AlFaw)** | Web prototype | An Arabic auction site prototype for historical artifacts (hosted on a teammate's account) |
+| **[AlFaw](https://github.com/linaalodhaybi/AlFaw)** | Web prototype | An Arabic auction site prototype for historical artifacts |
 
 ## Tools
 
